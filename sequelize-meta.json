@@ -1,0 +1,9 @@
+[
+  "20260625180854-create-country.js",
+  "20260625181003-create-genre.js",
+  "20260625181116-create-customer.js",
+  "20260625181241-create-shelf.js",
+  "20260625181359-create-order.js",
+  "20260625181458-create-author.js",
+  "20260625181619-create-book.js"
+]
